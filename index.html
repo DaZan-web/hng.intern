@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width-device-width, initial-scale="1.0">
+    <title>Front-End Wizard-Profile Card</title>
+    <link href="index.css"rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<article data-testid="test-profile-card" class="profile-card">
+  <header>
+    <h2 data-testid="test-user-name">Prince Pam Ezekiel</h2>
+  </header>
+<p data-testid="test-user-bio">
+  A Front-End developer with a passion for creating beautiful and functioning website
+</p>
+<p data-testid="test-user-time" id="user-time">current time(in millisecond)</p>
+<figure class="avatar-container">
+    <img src="c:\Users\USER-PC\Pictures\Application\Prince Pam Ezekiel.JPG" 
+        data-testid="test-user-avatar">
+        <figcaption>Profile picture</figcaption>
+</figure>
+<nav>
+<ul data-testid="test-user-social-links">
+  <li data-testid="test-user-social-linkedin">
+    <a href="https://linkedin.com/in/Prince-pam-6b177732a?" target="_blank" rel="noopen"><i class="fab fa-linkedin"></i>Linkedin</a>
+  </li>
+  <li data-testid="test-user-social-twitter">
+    <a href="https://twitter.com/PrincePam" target="_blank" rel="noopen"><i class="fab fa-twitter"></i>Twitter</a>
+  </li>
+  <li data-testid="test-user-social-Github">
+    <a href="https://github.com/DaZan-web" target="_blank" rel="noopen"><i class="fab fa-github"></i>Github</a>
+  </li>
+</ul>
+</nav>
+<section class="Hobbies">
+  <h3>Hobbies</h3>
+<ul data-testid="test-user-hobbies">
+  <li>coding</li>
+  <li>singing</li>
+  <li>dancing</li>
+  <li>reading</li>
+  <li>traveling</li>
+</ul>
+</section>
+<section class="Dislike">
+  <h3>Dislike</h3>
+<ul data-testid="test-user-dislike">
+  <li>bully</li>
+  <li>slow internet</li>
+  <li>negative vibes</li>
+  <li>rudeness</li>
+</ul>
+</section>
+</article>
+<script>
+  //funtion to update the time
+  function updateTime() {
+    const now = Date.now(); // current time in milliseconds
+    document.getElementById("time").textContent = now;
+  }
+  // Update every 100 milliseconds (0.1 second)
+  setInterval(updateTime, 100);
+</script>
+</body>
+</html>

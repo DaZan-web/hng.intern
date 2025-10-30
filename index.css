@@ -1,0 +1,67 @@
+* {
+box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+background-color: rgb(110, 60, 60);
+  font-family: Arial,sans-serif;
+}
+ body {
+  margin-top: 5px;
+  margin-bottom: 5px;
+  text-align:center;
+  min-height:100vh;
+  display:flex;
+}
+  article {
+    margin: auto;
+    padding: 20px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+}
+  .avatar-container {
+    margin-bottom: 20px;
+  }
+  .avatar-container img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ccc;
+  }
+  nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin-bottom: 20px;
+  }
+  nav ul li {
+    margin: 10px 0;
+  }
+  nav ul li a {
+    text-decoration: none;
+    color: #007BFF;
+    font-weight: bold;
+  }
+  nav ul li a:hover {
+    text-decoration: none;
+  }
+  .Hobbies, .Dislike {
+    margin-top: 20px;
+    text-align: left;
+  }
+  .Hobbies h3, .Dislike h3 {
+    margin-bottom: 10px;
+    color: #080808;
+  }
+  .Hobbies ul, .Dislike ul {
+    list-style-type: disc;
+    padding-left: 20px;
+  }
+  .social-links i {
+    margin: 0 10px;
+    font-size: 30px;
+    color:rgb(65, 65, 231)
+    transition: color 0.3s;
+  }
